@@ -4,8 +4,8 @@
   "_layers": ["common.json"],
   "_comment": "主池(自建中转):BASE_URL/key 在 shell env 注入(见 zsh-functions.zsh),不在 settings.json。allow 列表按你的积累保留。model 字段故意不声明。",
   "env": {
-    "ANTHROPIC_CUSTOM_MODEL_OPTION": "claude-fable-5-1[1m]",
-    "ANTHROPIC_CUSTOM_MODEL_OPTION_NAME": "Fable 5.1 1M (relay)",
+    "ANTHROPIC_CUSTOM_MODEL_OPTION": "claude-fable-5-2[1m]",
+    "ANTHROPIC_CUSTOM_MODEL_OPTION_NAME": "Fable 5.2 1M (relay)",
     "ANTHROPIC_DEFAULT_OPUS_MODEL": "claude-opus-5-5[1m]",
     "ANTHROPIC_DEFAULT_OPUS_MODEL_NAME": "Opus 5.5 1M",
     "ANTHROPIC_DEFAULT_SONNET_MODEL": "claude-sonnet-5-5",
@@ -17,7 +17,7 @@
   "availableModels": [
     "opus",
     "sonnet",
-    "claude-fable-5-1"
+    "claude-fable-5-2"
   ],
   "permissions": {
     "allow": [
@@ -51,7 +51,7 @@
   },
   "effortLevel": "high",
   "modelSettings": {
-    "claude-fable-5-1": {
+    "claude-fable-5-2": {
       "effortLevel": "xhigh"
     },
     "claude-opus-5-5": {
